@@ -1,6 +1,4 @@
-# Claude Context for Demo Router Worker
-
-This document provides context for AI assistants (like Claude) to understand and work with this project effectively.
+# Agent Context for Demo Router Worker
 
 ## Project Overview
 
